@@ -18,6 +18,8 @@ Das solltet ihr wissen...
 
 ### Infos zu Preisen
 
+<div class="preistabelle">
+
 | Preis | Ermäßigung | Wave | Extended Wave |
 |---|---|---|---|
 | **Regulärpreis** | – | **25 €** | **30 €** |
@@ -26,5 +28,7 @@ Das solltet ihr wissen...
 | **U30-Preis**, wenn Du 30 oder jünger bist | 5 € | 20 € | 25 € |
 | **Schnupper-Preis**, wenn Du zum ersten Mal zu uns kommst | 10 € | 15 € | 20 € |
 | **Bring-a-Friend-Preis**, wenn Du jemanden mitbringst, die\*der zum ersten Mal kommt | 10 € | 15 € | 20 € |
+
+</div>
 
 Die Ermäßigungen lassen sich nicht kombinieren. Bei manchen Waves können die Preise oder Ermäßigungen abweichen; das steht dann beim jeweiligen Termin. Workshops und Outdoor-Waves haben eigene Preise.

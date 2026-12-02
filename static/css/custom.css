@@ -113,3 +113,13 @@ h3[id^="wave-"] { scroll-margin-top: 80px; }
 table tbody > tr:nth-child(even) { background-color: transparent; }
 table tbody > tr > td,
 table tbody > tr > th { border-bottom: 0px solid var(--color-text); }
+
+/* Preistabelle auf dem Handy: Spalte "Ermäßigung" ausblenden, Kopfzeile und Preise nicht umbrechen */
+.preistabelle th:not(:first-child),
+.preistabelle td:not(:first-child) { white-space: nowrap; text-align: center; }
+@media (max-width: 600px) {
+  .preistabelle table { font-size: 0.9em; }
+  .preistabelle th, .preistabelle td { padding: 6px 4px; }
+  .preistabelle th:nth-child(2),
+  .preistabelle td:nth-child(2) { display: none; }
+}

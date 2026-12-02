@@ -10,6 +10,6 @@ room: "Proberaum 1"
 price: "15-25 Euro, siehe [Preise](#teilnahme)"
 facebook: "https://fb.me/e/4Rj6QVrs9"
 share_name: "Freitags-Wave"
-share_price: "15–25 € · Drop-in"
+share_price: "Drop-in: keine Anmeldung"
 detailed_page_homepage_content: false
 ---
