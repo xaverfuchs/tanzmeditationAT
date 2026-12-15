@@ -59,6 +59,15 @@ Anne Marie sucht leidenschaftlich und unermüdlich nach dem Wahren, dem Authenti
 
 Anne Marie ist DJ und registrierte Therapeutin und hat bei Gabrielle Roth, der Begründerin der 5Rhythmen®, gelernt und ihre Ausbildung gemacht. Sie arbeitet seit zwei Jahrzehnten mit Bewegung und ist als 5Rhythmen-Lehrerin akkreditiert für die Maps Waves und Heartbeat. Sie lebt in Victoria, Kanada, und unterrichtet dort sowie international. [www.annemariehogya.com](https://www.annemariehogya.com)
 
+**Links zu Anne Marie** </br>
+Schaut gerne mal in Anne Maries Website oder Social-Madia-Aktivität rein
+
+[<i class="fas fa-globe"></i>](https://www.annemariehogya.com) 
+[<i class="fab fa-facebook"></i>](https://www.facebook.com/anne.hogya) 
+[<i class="fab fa-instagram"></i>](https://www.instagram.com/annemariehogya)  
+[Seite auf 5Rhythms Global](https://www.5rhythms.com/teachers/Anne+Marie+Hogya)
+
+
 Fragen? [Kontaktiert uns einfach](#kontakt).
 
 ----
