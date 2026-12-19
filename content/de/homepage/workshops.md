@@ -36,9 +36,8 @@ Alle sind willkommen. Vorerfahrung ist nicht nötig.
 
 
 #### Preise
-* Bei Zahlung bis 15. Dezember 2026: 220 Euro
-* Bei Zahlung bis 10. Januar 2027: 250 Euro
-* Danach: 270 Euro
+* Early-Bird-Preis bei Zahlung bis 10. Januar 2027: 250 Euro
+* Danach regulärer Preis: 270 Euro
 
 Für Teilnehmer\*innen am 5Rhythmen Teacher Training: Dieser Workshop wird mit 12 Waves-Stunden angerechnet.
 
